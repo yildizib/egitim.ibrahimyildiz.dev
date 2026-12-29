@@ -12,8 +12,8 @@
 
 **Uzman incelemeleri**
 
-- **Kod Değerlendirme:** yapay zekâyla yazılmış uygulamayı yayından önce inceleyip raporlamak. 1 ya da 3 gün.
-- **Mimari Değerlendirme:** büyük sistemler için risk listesi ve yol haritası. Birkaç gün ya da 2-3 hafta.
+- **Ürün ve Kod Değerlendirme:** yapay zekâyla kendi uygulamasını yapan kişiler ve küçük işletmeler için ürünü, yapısını ve kodunu inceleyip öneri sunmak. 1 ya da 3 gün.
+- **Mimari Değerlendirme:** kurumların kritik sistemleri için bağımsız değerlendirme, risk kaydı ve yol haritası. Birkaç gün ya da 2-3 hafta.
 
 ## Site
 
@@ -22,7 +22,7 @@ Ana sayfa: **https://egitim.ibrahimyildiz.dev/**
 - [İş Hayatında Yapay Zekâ](https://egitim.ibrahimyildiz.dev/is-hayatinda-yapay-zeka/)
 - [Kendi İşini Çöz](https://egitim.ibrahimyildiz.dev/kendi-isini-coz/)
 - [Fikirden Ürüne](https://egitim.ibrahimyildiz.dev/fikirden-urune/)
-- [Kod Değerlendirme](https://egitim.ibrahimyildiz.dev/kod-degerlendirme/)
+- [Ürün ve Kod Değerlendirme](https://egitim.ibrahimyildiz.dev/kod-degerlendirme/)
 - [Mimari Değerlendirme](https://egitim.ibrahimyildiz.dev/mimari-degerlendirme/)
 
 İletişim: egitim@yapayzekaakademi.com.tr
@@ -41,8 +41,8 @@ Hands-on AI training and expert reviews for your work. İbrahim Yıldız and Has
 
 **Expert reviews**
 
-- **AI Code Review:** reviewing an AI-written app before launch, with a clear report. 1 or 3 days.
-- **Architecture Assessment:** a risk list and roadmap for large systems. A few days or 2-3 weeks.
+- **Product and Code Review:** for people and small businesses who built their own app with AI: a review of the product, its structure and code, with recommendations. 1 or 3 days.
+- **Architecture Assessment:** an independent assessment of critical systems, with a risk register and roadmap. A few days or 2-3 weeks.
 
 ## Website
 
@@ -51,7 +51,7 @@ Home page: **https://egitim.ibrahimyildiz.dev/en/**
 - [AI at Work](https://egitim.ibrahimyildiz.dev/is-hayatinda-yapay-zeka/en/)
 - [Solve Your Own Task](https://egitim.ibrahimyildiz.dev/kendi-isini-coz/en/)
 - [From Idea to Product](https://egitim.ibrahimyildiz.dev/fikirden-urune/en/)
-- [AI Code Review](https://egitim.ibrahimyildiz.dev/kod-degerlendirme/en/)
+- [Product and Code Review](https://egitim.ibrahimyildiz.dev/kod-degerlendirme/en/)
 - [Architecture Assessment](https://egitim.ibrahimyildiz.dev/mimari-degerlendirme/en/)
 
 Contact: egitim@yapayzekaakademi.com.tr
