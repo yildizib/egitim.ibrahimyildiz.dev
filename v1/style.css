@@ -1,0 +1,208 @@
+@font-face{font-family:"Baloo 2";font-weight:700 800;font-display:swap;src:url(fonts/baloo2-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:"Baloo 2";font-weight:700 800;font-display:swap;src:url(fonts/baloo2-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC}
+@font-face{font-family:Nunito;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:Nunito;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC}
+
+:root{
+  --ink:#1e2a3a; --cream:#fff8ee; --paper:#fff; --tea:#b4400b;
+  --teal:#0f6e66; --lemon:#fdf0c3; --soft:#47566a;
+  --line:2.5px solid var(--ink);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.6 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.6rem,3vw,2.125rem);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(1.35rem,2.4vw,1.75rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0;max-width:62ch}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit;text-underline-offset:.2em}
+svg{display:block}
+:focus-visible{outline:3px solid var(--tea);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.band{padding-block:clamp(3.5rem,8vw,6.5rem)}
+.lead{font-size:1.125rem;color:var(--soft);margin-top:1rem}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:20}
+
+.btn{display:inline-block;padding:.8rem 1.4rem;border:var(--line);border-radius:12px;background:var(--tea);color:#fff;font-weight:800;text-decoration:none}
+.btn:hover{background:#933407}
+.btn.quiet{background:transparent;color:var(--ink)}
+.btn.quiet:hover{background:var(--lemon)}
+
+/* Üst menü */
+.top{position:sticky;top:0;z-index:10;background:var(--cream);border-bottom:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:1.75rem;min-height:4.25rem}
+.brand{font:800 1.15rem/1.1 "Baloo 2",sans-serif;text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:1.5rem}
+.top nav a{text-decoration:none;font-weight:700}
+.top nav a:hover{text-decoration:underline}
+.top .btn{white-space:nowrap;padding:.45rem 1rem;font-size:1rem}
+
+.top .lang{font-weight:800;padding:.5rem .35rem}
+
+/* Açılış */
+.hero{padding-block:clamp(1.5rem,3vw,2.25rem) clamp(2rem,3.5vw,2.75rem)}
+.hero h1{display:flex;flex-wrap:wrap;column-gap:.28em}
+.hero .lead{font-size:clamp(1.1rem,1.7vw,1.25rem);max-width:44ch}
+.acts{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.75rem}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:clamp(1.5rem,2.5vw,1.9rem)}
+.panel{border:var(--line);border-radius:16px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}
+.panel:nth-child(1){transform:rotate(-1.2deg)}
+.panel:nth-child(2){transform:rotate(.6deg)}
+.panel:nth-child(3){transform:rotate(-.4deg)}
+.when{background:var(--ink);color:#fff;font:700 1rem/1 "Baloo 2",sans-serif;padding:.8rem 1.1rem .65rem}
+.say{margin:1rem 1rem 0;padding:.65rem .9rem;border:var(--line);border-radius:14px 14px 14px 2px;background:var(--lemon);font-weight:800;line-height:1.35;min-height:4.1rem;display:flex;align-items:center}
+.panel svg{width:100%;height:auto;padding:.5rem 1rem 0}
+.cap{padding:.75rem 1.1rem 0;font-weight:600;line-height:1.4}
+.temp{margin-top:auto;padding:.75rem 1.1rem 1.2rem;font-weight:800}
+.bar{height:14px;border:var(--line);border-radius:99px;margin-top:.35rem;overflow:hidden}
+.bar i{display:block;height:100%;width:var(--t);background:var(--c);animation:pour 1.1s .25s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pour{from{width:0}}
+
+/* Girişte seçim kartları */
+.choose{border-bottom:var(--line)}
+.choose h2{font-size:1.25rem;font-weight:700;margin-top:1.75rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.5rem}
+.cards.two{grid-template-columns:1fr 1fr;margin-top:.9rem}
+.card{display:flex;flex-direction:column;height:100%;border:var(--line);border-radius:16px;background:var(--paper);padding:1rem;text-decoration:none}
+.card:hover{background:var(--lemon)}
+.card:hover .say{background:var(--paper)}
+.card svg{display:block;width:100%;max-width:15rem;height:auto;margin:0 auto .9rem}
+.card .txt{display:flex;flex-direction:column;flex:1;min-width:0}
+.card .say{display:block;margin:0 0 .8rem;min-height:0}
+.card b{font:700 1.2rem/1.2 "Baloo 2",sans-serif;margin-top:auto}
+.card .len{color:var(--soft);font-weight:700}
+.two .card{flex-direction:row;align-items:center;gap:1.1rem}
+.two .card svg{width:9.5rem;flex:none;margin:0}
+.unsure{margin-top:1.25rem;font-weight:700}
+.story .strip{margin-top:1.25rem}
+
+/* Her eğitimin başlangıç şeridi */
+.course{padding-top:0;scroll-margin-top:-1.25rem}
+.course .lead:first-child{margin-top:0}
+.opener{background:var(--lemon);border-bottom:var(--line);margin-bottom:clamp(2rem,4vw,3rem)}
+.opener .wrap{display:flex;align-items:flex-end;gap:clamp(1rem,3vw,2rem);padding-top:1.25rem}
+.opener svg{display:block;width:clamp(7.5rem,18vw,12rem);height:auto;flex:none;margin-bottom:-2px}
+.opener .wrap>div{padding-bottom:1.25rem;align-self:center}
+.opener .no{display:inline-block;background:var(--tea);color:#fff;font-weight:800;border-radius:99px;padding:.1rem .8rem;margin-bottom:.5rem}
+#kendi-isini-coz .opener{background:#cdeee6}
+#kendi-isini-coz .no{background:var(--teal)}
+#fikirden-urune .opener{background:#d6e4ff}
+#fikirden-urune .no{background:#1f55b8}
+.review .opener{background:#fbd9cb}
+.review .no{background:var(--ink)}
+.review+.review{border-top:var(--line)}
+#danismanlik{scroll-margin-top:-1.25rem}
+.opener h2{font-size:clamp(1.5rem,2.8vw,2rem)}
+.opener .len{font-weight:700;margin-top:.2rem}
+
+/* Ana eğitim */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.asks{display:grid;gap:1.1rem}
+.asks li{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;font-weight:600}
+.asks b{color:var(--tea);font-weight:800}
+.sub{margin-top:clamp(3rem,6vw,4.5rem)}
+.sessions{margin-top:1.5rem;display:grid;gap:.75rem}
+details{border:var(--line);border-radius:14px;background:var(--paper)}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:1rem;padding:.95rem 1.2rem;font:700 1.2rem/1.2 "Baloo 2",sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";margin-left:auto;flex:none;width:.65rem;height:.65rem;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s}
+details[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+summary .n{flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--tea);color:#fff;display:grid;place-items:center;font-size:1.15rem;padding-top:.15rem}
+.in{padding:0 1.2rem 1.3rem 4.4rem}
+.dots li{position:relative;padding-left:1.2rem;margin-top:.4rem}
+.dots li::before{content:"";position:absolute;left:0;top:.65em;width:.45rem;height:.45rem;border-radius:50%;background:currentColor}
+.safe{display:flex;gap:.6rem;align-items:flex-start;margin-top:1rem;color:var(--teal);font-weight:800}
+.safe svg{flex:none;width:1.3rem;margin-top:.2rem}
+.gain{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+.gain h3{padding-bottom:.6rem;border-bottom:var(--line);margin-bottom:.8rem}
+.gain .e{color:var(--teal)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:2rem}
+.steps li{position:relative;padding:1.6rem 1rem 0 0;border-top:var(--line)}
+.steps li::before{content:"";position:absolute;top:-.6rem;left:0;width:1rem;height:1rem;border-radius:50%;background:var(--cream);border:var(--line)}
+.steps li:last-child::before{background:var(--tea)}
+.steps b{display:block;font:700 1.125rem/1.2 "Baloo 2",sans-serif}
+
+/* Veri güvenliği */
+.dark{background:var(--ink);color:#fff}
+.dark .lead{color:#d3dbe6}
+.mail{background:#fff;color:var(--ink);border-radius:16px;padding:1.5rem}
+.mail p{font-size:1.0625rem;line-height:1.9}
+.mail mark{background:#fbd9cb;color:inherit;border-radius:5px;padding:.1rem .35rem;font-weight:800}
+.mail.on mark{background:#c5ebe4}
+.mail .btn{margin-top:1.25rem;font:800 1.05rem Nunito,sans-serif;cursor:pointer}
+.mail .state{margin-top:.9rem;font-weight:700;font-size:1rem;color:var(--soft)}
+.dark .dots{margin-top:1.5rem}
+
+/* Diğer eğitimler */
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.levels{display:grid;grid-template-columns:5fr 6fr;gap:1.1rem;margin-top:2rem;align-items:start}
+.level{border:var(--line);border-radius:16px;background:var(--paper);padding:1.6rem}
+.level:last-child{background:var(--lemon)}
+.level .dots{margin-top:1rem}
+.meta{font-weight:700;color:var(--soft);margin-top:.25rem}
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:2rem;border:var(--line);border-radius:16px;background:var(--cream);overflow:hidden}
+.weeks li{padding:1.4rem 1.25rem}
+.weeks li+li{border-left:var(--line)}
+.weeks span{font-weight:800;color:var(--tea)}
+.weeks h3{font-size:1.15rem;margin:.15rem 0 .5rem}
+.weeks p{font-size:1rem;line-height:1.5}
+.after{margin-top:1.5rem}
+.white{background:var(--paper);border-block:var(--line)}
+
+.who{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);margin-top:2rem}
+.who p{margin-top:.5rem}
+.faq{margin-top:2rem;display:grid;gap:.75rem}
+.faq summary{font:800 1.0625rem/1.35 Nunito,sans-serif}
+.faq .in{padding-left:1.2rem}
+
+.academy{margin-top:2rem;font-weight:700}
+.end{background:var(--teal);color:#fff}
+.end .lead{color:#e2f4f1}
+.end .btn{background:#fff;color:var(--ink)}
+.end .btn:hover{background:var(--lemon)}
+footer{background:var(--ink);color:#d3dbe6;padding-block:1.75rem;font-size:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+
+/* Kısa reklam sayfası */
+.short .band{padding-block:clamp(2.75rem,6vw,4.5rem)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,4vw,3rem)}
+.facts h2{font-size:1.25rem;font-weight:700}
+.facts p{margin-top:.4rem}
+.brief{margin-top:1.5rem;border-top:var(--line)}
+.brief li{display:grid;grid-template-columns:2.2rem 1.2fr 1fr;gap:1.1rem;align-items:center;padding:.9rem 0;border-bottom:var(--line)}
+.brief .n{width:2.2rem;height:2.2rem;border-radius:50%;background:var(--tea);color:#fff;display:grid;place-items:center;font:700 1.15rem/1 "Baloo 2",sans-serif;padding-top:.15rem}
+.brief h3{font-size:1.2rem}
+.short .safe{margin-top:1.5rem}
+.short .weeks{background:var(--paper)}
+@media (min-width:821px){.levels.even{grid-template-columns:1fr 1fr;align-items:stretch}}
+
+@media (max-width:820px){
+  .facts{grid-template-columns:1fr}
+  .brief li{grid-template-columns:2.2rem 1fr;row-gap:.1rem}
+  .brief p{grid-column:2}
+  .top nav{display:none}
+  .top .wrap{gap:1rem}
+  .brand{font-size:1.05rem}
+  .strip{grid-template-columns:1fr;gap:1.25rem}
+  .panel svg{max-width:20rem;margin-inline:auto}
+  .say{min-height:0}
+  .split,.gain,.levels,.who{grid-template-columns:1fr}
+  .cards,.cards.two{grid-template-columns:1fr;gap:.8rem}
+  .card,.two .card{flex-direction:row;align-items:center;gap:.8rem;padding:.8rem}
+  .card svg,.two .card svg{width:6.5rem;flex:none;margin:0}
+  .card .say{padding:.45rem .7rem;margin-bottom:.5rem}
+  .steps,.weeks{grid-template-columns:1fr}
+  .steps{border-left:var(--line);margin-left:.5rem}
+  .steps li{border-top:0;padding:0 0 1.4rem 1.5rem}
+  .steps li:last-child{padding-bottom:0}
+  .steps li::before{left:-.6rem;top:.2rem}
+  .weeks li+li{border-left:0;border-top:var(--line)}
+  .in{padding-left:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
