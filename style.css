@@ -79,6 +79,25 @@ svg{display:block}
 .unsure{margin-top:1.25rem;font-weight:700}
 .story .strip{margin-top:1.25rem}
 
+/* Her eğitimin başlangıç şeridi */
+.course{padding-top:0;scroll-margin-top:-1.25rem}
+.course .lead:first-child{margin-top:0}
+.opener{background:var(--lemon);border-bottom:var(--line);margin-bottom:clamp(2rem,4vw,3rem)}
+.opener .wrap{display:flex;align-items:flex-end;gap:clamp(1rem,3vw,2rem);padding-top:1.25rem}
+.opener svg{display:block;width:clamp(7.5rem,18vw,12rem);height:auto;flex:none;margin-bottom:-2px}
+.opener .wrap>div{padding-bottom:1.25rem;align-self:center}
+.opener .no{display:inline-block;background:var(--tea);color:#fff;font-weight:800;border-radius:99px;padding:.1rem .8rem;margin-bottom:.5rem}
+#kendi-isini-coz .opener{background:#cdeee6}
+#kendi-isini-coz .no{background:var(--teal)}
+#fikirden-urune .opener{background:#d6e4ff}
+#fikirden-urune .no{background:#1f55b8}
+.review .opener{background:#fbd9cb}
+.review .no{background:var(--ink)}
+.review+.review{border-top:var(--line)}
+#danismanlik{scroll-margin-top:-1.25rem}
+.opener h2{font-size:clamp(1.5rem,2.8vw,2rem)}
+.opener .len{font-weight:700;margin-top:.2rem}
+
 /* Ana eğitim */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
 .asks{display:grid;gap:1.1rem}
@@ -100,8 +119,6 @@ summary .n{flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var
 .gain{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
 .gain h3{padding-bottom:.6rem;border-bottom:var(--line);margin-bottom:.8rem}
 .gain .e{color:var(--teal)}
-.time{margin-top:2.5rem;padding:1.6rem 1.8rem;background:var(--lemon);border:var(--line);border-radius:16px}
-.time p{margin-top:.5rem}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:2rem}
 .steps li{position:relative;padding:1.6rem 1rem 0 0;border-top:var(--line)}
 .steps li::before{content:"";position:absolute;top:-.6rem;left:0;width:1rem;height:1rem;border-radius:50%;background:var(--cream);border:var(--line)}
@@ -135,15 +152,13 @@ summary .n{flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var
 .after{margin-top:1.5rem}
 .white{background:var(--paper);border-block:var(--line)}
 
-.consult{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);margin-top:2.5rem}
-.consult p{margin-top:.6rem}
-.consult .dots{margin-top:1rem}
 .who{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);margin-top:2rem}
 .who p{margin-top:.5rem}
 .faq{margin-top:2rem;display:grid;gap:.75rem}
 .faq summary{font:800 1.0625rem/1.35 Nunito,sans-serif}
 .faq .in{padding-left:1.2rem}
 
+.academy{margin-top:2rem;font-weight:700}
 .end{background:var(--teal);color:#fff}
 .end .lead{color:#e2f4f1}
 .end .btn{background:#fff;color:var(--ink)}
@@ -174,7 +189,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-be
   .strip{grid-template-columns:1fr;gap:1.25rem}
   .panel svg{max-width:20rem;margin-inline:auto}
   .say{min-height:0}
-  .split,.gain,.levels,.consult,.who{grid-template-columns:1fr}
+  .split,.gain,.levels,.who{grid-template-columns:1fr}
   .cards,.cards.two{grid-template-columns:1fr;gap:.8rem}
   .card,.two .card{flex-direction:row;align-items:center;gap:.8rem;padding:.8rem}
   .card svg,.two .card svg{width:6.5rem;flex:none;margin:0}
