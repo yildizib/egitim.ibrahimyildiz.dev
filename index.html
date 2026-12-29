@@ -14,15 +14,19 @@
 <meta property="og:url" content="https://egitim.ibrahimyildiz.dev/">
 <meta property="og:title" content="İşinizde sizi en çok ne yoruyor?">
 <meta property="og:description" content="İş hayatı, tekrar eden işler ve ürün fikirleri için uygulamalı yapay zekâ eğitimleri. Uygulamalar ve büyük sistemler için değerlendirme.">
-<meta name="theme-color" content="#fbf8ef">
+<meta property="og:image" content="https://egitim.ibrahimyildiz.dev/img/og.jpg">
+<meta property="og:image:width" content="1120">
+<meta property="og:image:height" content="746">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <a class="skip" href="#icerik">İçeriğe geç</a>
 <header class="header"><div class="wrap nav">
 <a class="brand" href="#icerik"><img src="favicon.svg" alt="" width="36" height="36"><span>Yapay Zekâ Eğitimleri<small>İşinize göre, uygulamalı</small></span></a>
-<nav class="links" id="menu" aria-label="Bölümler"><a href="#egitimler">Eğitimler</a><a href="#guvenlik">Veri güvenliği</a><a href="#danismanlik">Uzman incelemesi</a><a href="#sorular">Sorular</a><a class="btn" href="#iletisim">Ön görüşme</a></nav>
+<nav class="links" id="menu" aria-label="Bölümler"><a href="#egitimler">Eğitimler</a><a href="#danismanlik">Uzman incelemesi</a><a href="#guvenlik">Veri güvenliği</a><a href="#sorular">Sorular</a><a class="btn" href="#iletisim">Ön görüşme</a></nav>
 <a class="lang" href="en/" lang="en" hreflang="en" aria-label="English version">EN</a>
 <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
 </div></header>
@@ -34,76 +38,29 @@
 </div><img class="arch" src="img/birlikte.webp" width="1120" height="746" alt="Masada raporlar ve çay eşliğinde birlikte çalışan iki kişi"></div></section>
 <section class="pick" id="egitimler"><div class="wrap">
 <h2>Size en yakın olanı seçin</h2>
-<ul class="cards">
-<li><a class="card is" href="#is-hayatinda"><q>“Rapor, teklif, e&#8209;posta bitmiyor.”</q><b>İş Hayatında Yapay Zekâ</b><span>5 oturum</span></a></li>
-<li><a class="card kendi" href="#kendi-isini-coz"><q>“Her hafta aynı işi yapıyorum.”</q><b>Kendi İşini Çöz</b><span>Yarım gün ya da 1 gün</span></a></li>
-<li><a class="card fikir" href="#fikirden-urune"><q>“Fikrim var, yazılım bilmiyorum.”</q><b>Fikirden Ürüne</b><span>4 hafta</span></a></li>
+<ul class="rows">
+<li id="is-hayatinda"><a class="row is" href="is-hayatinda-yapay-zeka/"><q>“Rapor, teklif, e&#8209;posta bitmiyor.”</q><span><b>İş Hayatında Yapay Zekâ</b>Patronlar, yöneticiler ve ekipleri</span><span class="time">5 oturum</span></a></li>
+<li id="kendi-isini-coz"><a class="row kendi" href="kendi-isini-coz/"><q>“Her hafta aynı işi yapıyorum.”</q><span><b>Kendi İşini Çöz</b>Ofis çalışanları ve esnaf</span><span class="time">Yarım gün ya da 1 gün</span></a></li>
+<li id="fikirden-urune"><a class="row fikir" href="fikirden-urune/"><q>“Fikrim var, yazılım bilmiyorum.”</q><span><b>Fikirden Ürüne</b>Kendi ürününü yapmak isteyenler</span><span class="time">4 hafta</span></a></li>
 </ul>
-<h2>Eğitim değil, ikinci bir göz mü gerekiyor?</h2>
-<ul class="cards two">
-<li><a class="card uzman" href="#kod-degerlendirme"><q>“Uygulamamı yapay zekâyla yaptım, doğru yolda mıyım?”</q><b>Ürün ve Kod Değerlendirme</b><span>Bireyler ve küçük işletmeler için, 1 ya da 3 gün</span></a></li>
-<li><a class="card kurum" href="#mimari-degerlendirme"><q>“Sistemimiz büyüdü, riskler nerede?”</q><b>Mimari Değerlendirme</b><span>Kurumsal şirketler için, Birkaç gün ya da 2-3 hafta</span></a></li>
+<h2 id="danismanlik">Eğitim değil, ikinci bir göz mü gerekiyor?</h2>
+<ul class="rows">
+<li id="kod-degerlendirme"><a class="row uzman" href="kod-degerlendirme/"><q>“Uygulamamı yapay zekâyla yaptım, doğru yolda mıyım?”</q><span><b>Ürün ve Kod Değerlendirme</b>Uygulamasını yapay zekâyla yapan kişiler ve küçük işletmeler</span><span class="time">1 ya da 3 gün</span></a></li>
+<li id="mimari-degerlendirme"><a class="row kurum" href="mimari-degerlendirme/"><q>“Sistemimiz büyüdü, riskler nerede?”</q><span><b>Mimari Değerlendirme</b>Kurumlar, şirketler ve büyük ekipler</span><span class="time">Birkaç gün ya da 2-3 hafta</span></a></li>
 </ul>
 <p class="help">Emin değil misiniz? <a href="#iletisim">15 dakikada birlikte bulalım</a></p>
 </div></section>
 <div class="wrap"><ul class="facts"><li>Kendi işinizle öğrenirsiniz</li><li>Verinizi koruyarak çalışırsınız</li><li>Eğitimden sonra da destek alırsınız</li></ul></div>
-<section id="is-hayatinda" class="is">
-<div class="band"><div class="wrap"><span class="pill">Eğitim</span><h2>İş Hayatında Yapay Zekâ</h2><span class="time">5 oturum</span></div></div>
-<div class="wrap detail grid">
-<div><p class="intro">Seviyeniz ne olursa olsun, yapay zekâyı kendi işinizde ve verinizi koruyarak kullanmayı öğrenirsiniz. Patronlar, yöneticiler ve ekipleri için 5 oturum ve 30 gün takip.</p><div class="out"><b>Eğitim sonunda</b><p>Kendi yazışma, rapor ve tekliflerinizde yapay zekâyı nasıl kullanacağınızı, neyi paylaşmayacağınızı bilirsiniz.</p></div><a class="btn" href="mailto:egitim@yapayzekaakademi.com.tr?subject=%C4%B0%C5%9F%20Hayat%C4%B1nda%20Yapay%20Zek%C3%A2%3A%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme">Bu eğitim için görüşelim</a></div>
-<div><h3>İşinizden örnekler</h3><ul class="dots ex"><li>Toplantı notlarından takip edilebilir bir aksiyon listesi çıkarmak</li><li>Satış teklifini şirketinizin diline uygun hazırlamak</li><li>Uzun bir raporu yönetici özetine çevirmek</li></ul><h3>Beş oturumda neler var?</h3><details open><summary>1. Akıllı Yönetim ve Verimlilik</summary><ul class="dots"><li>ChatGPT, Claude ve Gemini'yi işte kullanmaya başlama</li><li>Günlük işlerde zaman kazanma, tekrarlayan işleri hızlandırma</li><li>E-posta, teklif ve yazışmaları dakikalar içinde hazırlama</li><li>Belge ve raporları hızla özetleme</li><li>Toplantı gündemi, notlar ve karar süreçleri</li></ul><p>Güvenlik: hangi bilgi hiç yapıştırılmaz</p></details>
-<details><summary>2. Rakip Analizi ve Strateji</summary><ul class="dots"><li>Rakip ve pazar analizini yapay zekâ ile hızlandırma</li><li>Yeni müşteri, pazar ve fırsatları keşfetme</li><li>Sektör ve trend araştırmalarını otomatikleştirme</li><li>Yönetici kararlarında yapay zekâ desteği</li><li>Büyüme ve iş geliştirme stratejileri</li></ul><p>Güvenlik: bulunan bilginin kaynağını doğrulama</p></details>
-<details><summary>3. Satış, Pazarlama ve Müşteri</summary><ul class="dots"><li>Etkili satış teklifleri ve sunumlar hazırlama</li><li>Sosyal medya, içerik ve reklam metinlerini hızla üretme</li><li>Kampanya ve hedef kitle planlama</li><li>Müşteri iletişimi ve CRM süreçleri</li><li>Satışı artıran ikna edici mesajlar yazma</li></ul><p>Güvenlik: müşteri verisini etiketle maskeleme</p></details>
-<details><summary>4. Finans, Operasyon ve Dönüşüm</summary><ul class="dots"><li>Gelir-gider ve finansal analizleri kolaylaştırma</li><li>Maliyet ve tasarruf fırsatlarını bulma</li><li>Excel ve verilerle daha hızlı çalışma</li><li>İş akışları ve operasyonel verimlilik</li><li>İşletmeye özel yapay zekâ kullanım senaryoları</li></ul><p>Güvenlik: finans verisi ve IBAN yerine etiketli sürümle çalışma</p></details>
-<details><summary>5. Güvenli Kullanım ve Yapay Zekânın Sınırları</summary><ul class="dots"><li>Ne yapıştırılır, ne yapıştırılmaz</li><li>Hesap ve gizlilik ayarları</li><li>Yapay zekâ neden yanılır ve çıktı nasıl doğrulanır</li><li>Şirket için kısa bir kullanım kuralı</li></ul></details>
-</div>
-</div></section>
-<section class="story"><div class="wrap"><h2>Çayınız soğumadan işiniz bitsin.</h2>
-<ul class="panels"><li><img src="img/once.webp" width="484" height="722" loading="lazy" alt="Akşam ofiste, kâğıt yığınlarının arasında yorgun bir çalışan"><div><h3>Önce</h3><p>Rapor yine size bakıyor.</p></div></li>
-<li><img src="img/egitimde.webp" width="484" height="722" loading="lazy" alt="Aynı çalışan bilgisayar başında çalışırken"><div><h3>Eğitimde</h3><p>Taslağı o hazırlar, kararı siz verirsiniz.</p></div></li>
-<li><img src="img/sonra.webp" width="484" height="722" loading="lazy" alt="Bitmiş rapor ve sıcak çayla rahatlamış çalışan"><div><h3>Sonra</h3><p>Rapor hazır, keyif yerinde.</p></div></li>
-</ul></div></section>
 <section class="security" id="guvenlik"><div class="wrap grid">
-<div><h2>Veriniz sizde kalsın</h2><p>Yapay zekâya göndermeden önce gerçek bilgiyi etiketle değiştirirsiniz. Eşleşme listesi yalnızca sizde durur.</p>
-<ul class="dots"><li>Kimlik, IBAN ve kart numarasının gerçeği asla yapıştırılmaz.</li><li>Şifre, sağlık ve maaş bilgisi etiketle bile yapıştırılmaz.</li><li>Çıktı taslaktır; rakamı, tarihi ve ismi siz kontrol edersiniz.</li></ul>
+<div><h2>Veri güvenliğini bir yöntem olarak öğretiyoruz</h2><p>Her eğitimde aynı üç adımı kendi işinizle uygularsınız. Bir süre sonra alışkanlığa dönüşür.</p>
+<ol class="method"><li><b>Ayırın</b>Şifre, sağlık ve maaş bilgisi yapay zekâya hiç gitmez.</li><li><b>Maskeleyin</b>İsim, şirket ve IBAN yerine etiket yazarsınız. Hangi etiketin kime ait olduğu yalnızca sizde durur.</li><li><b>Kontrol edin</b>Gelen cevap taslaktır; rakamı, tarihi ve ismi siz doğrularsınız.</li></ol>
 <p>Maskeleme riskleri azaltır; tek başına güvenliği garanti etmez.</p></div>
-<div class="demo" id="mail"><p class="mail">Sayın <mark data-m="[Müşteri 1]">Ayşe Örnek</mark>, <mark data-m="[Şirket 1]">Örnek Tekstil</mark> adına kesilen faturanın ödemesini <mark data-m="[IBAN 1]">TR00 0000 0000 0000</mark> hesabına bekliyoruz.</p>
+<div><div class="demo" id="mail"><p class="mail">Sayın <mark data-m="[Müşteri 1]">Ayşe Örnek</mark>, <mark data-m="[Şirket 1]">Örnek Tekstil</mark> adına kesilen faturanın ödemesini <mark data-m="[IBAN 1]">TR00 0000 0000 0000</mark> hesabına bekliyoruz.</p>
 <button class="btn" type="button" hidden>Bilgileri maskele</button><p class="state" aria-live="polite">Örnek metin, bütün bilgiler uydurmadır.</p></div>
+<p class="app">Maskelemeyi sizin yerinize yapan bir uygulama da geliştiriyoruz: <a href="https://ibrahimyildiz.dev/my-gpt-desktop/">my-gpt-desktop</a>. ChatGPT’ye yazdığınız mesajda bulduğu özel bilgileri bilgisayarınızdan çıkmadan maskeler, cevap gelince yerine koyar.</p></div>
 </div></section>
-<section id="kendi-isini-coz" class="kendi">
-<div class="band"><div class="wrap"><span class="pill">Eğitim</span><h2>Kendi İşini Çöz</h2><span class="time">Yarım gün ya da 1 gün</span></div></div>
-<div class="wrap detail grid">
-<div><p class="intro">Tekrar eden bir işinizi küçük bir araçla ya da otomasyonla kendiniz çözmeyi öğrenirsiniz. Derste herkes kendi işiyle çalışır.</p><div class="out"><b>Eğitim sonunda</b><p>Kendi işiniz için denediğiniz küçük bir araç ya da otomasyon ve sonucu nasıl kontrol edeceğiniz.</p></div><a class="btn" href="mailto:egitim@yapayzekaakademi.com.tr?subject=Kendi%20%C4%B0%C5%9Fini%20%C3%87%C3%B6z%3A%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme">Bu eğitim için görüşelim</a></div>
-<div><h3>İşinizden örnekler</h3><ul class="dots ex"><li>PDF faturalardaki bilgileri tabloya aktarmak</li><li>Haftalık raporu her seferinde baştan yazmamak</li><li>E-posta, tablo ve mesajlaşma adımlarını birbirine bağlamak</li></ul><h3>İki seviye</h3><details open><summary>Seviye 1: İlk Adım<small>Yarım gün, sonrasında 15 gün destek</small></summary><ul class="dots"><li>Kendi tekrar eden işinizi seçmek</li><li>PDF, e-posta ve formlardan veri çıkarmak</li><li>Hep aynı metinler için şablon hazırlamak</li><li>Bir tabloyu ya da raporu otomatikleştirmek</li><li>Sonucu kontrol etmek ve gizli veriyi korumak</li></ul></details>
-<details><summary>Seviye 2: Akış ve Küçük Uygulama<small>1 gün, sonrasında 30 gün destek</small></summary><ul class="dots"><li>İşin adımlarını ve akışını çizmek</li><li>İki üç adımı birbirine bağlamak</li><li>E-posta, tablo ve mesajlaşmayı birlikte kullanmak</li><li>Küçük bir uygulama yapmak</li><li>Test etmek ve bozulunca ne yapılacağını bilmek</li><li>Şifreleri, anahtarları ve müşteri verisini korumak</li></ul></details>
-</div>
-</div></section>
-<section id="fikirden-urune" class="fikir">
-<div class="band"><div class="wrap"><span class="pill">Eğitim</span><h2>Fikirden Ürüne</h2><span class="time">4 hafta</span></div></div>
-<div class="wrap detail grid">
-<div><p class="intro">Kod bilmeden ya da az bilerek, kendi fikrinizi adım adım çalışan bir ilk ürüne dönüştürmeyi öğrenin.</p><p class="note">Online ya da yüz yüze canlı sınıf dersi, her dersten sonra küçük bir ödev. Dört hafta boyunca destek grubu açık; gerektiğinde yarım saate kadar birebir görüşme yapılır.</p><div class="out"><b>Eğitim sonunda</b><p>Kendi fikrinizin üzerinde çalıştığınız bir ilk sürüm ve yayına çıkmadan önce neyi kontrol edeceğinizin listesi.</p></div><a class="btn" href="mailto:egitim@yapayzekaakademi.com.tr?subject=Fikirden%20%C3%9Cr%C3%BCne%3A%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme">Bu eğitim için görüşelim</a></div>
-<div><h3>Nasıl fikirler olabilir?</h3><ul class="dots ex"><li>Müşterilerinizin randevu alabildiği küçük bir uygulama</li><li>Sipariş ve stok takibi için basit bir panel</li><li>Üyelerinize özel içerik sunan bir site</li></ul><h3>Dört hafta, dört canlı ders</h3><details open><summary>1. hafta: Fikir ve ilk sürüm</summary><p>Fikri tek cümleye indirir, ilk sürümde ne olup ne olmayacağını seçer ve yapmaya başlarsınız.</p></details>
-<details><summary>2. hafta: Geliştirme ve kontrol</summary><p>Yapılanı anlar, test eder, değişiklikleri kaydeder ve gerektiğinde geri dönersiniz.</p></details>
-<details><summary>3. hafta: Gizli bilgiler ve güvenlik</summary><p>Şifreler, kullanıcı girişi, yetkiler, kişisel veri ve KVKK.</p></details>
-<details><summary>4. hafta: Yayına çıkma</summary><p>Yayın öncesi yapı ve güvenlik kontrolünü birlikte yapar, ürününüzü yayına hazırlarız.</p></details>
-</div>
-</div></section>
-<div id="danismanlik">
-<section id="kod-degerlendirme" class="uzman">
-<div class="band"><div class="wrap"><span class="pill">Uzman incelemesi</span><h2>Ürün ve Kod Değerlendirme</h2><span class="time">1 ya da 3 gün</span></div></div>
-<div class="wrap detail grid">
-<div><p class="intro">Kendi işi için yapay zekâyla uygulama yapan kişilere ve küçük işletmelere. Yalnızca koda bakmayız; ürünün işinizi görüp görmediğini, yapısını ve güvenliğini birlikte değerlendirir, sonraki adımı öneririz.</p><p class="note"><a href="kod-degerlendirme/">Ayrıntıları görün</a></p><div class="out"><b>Elinize geçen</b><p>Önem sırasına göre bulgular, düzeltme önerileri ve net bir yön: devam edin, önce düzeltin ya da başka bir yol seçin.</p></div><a class="btn" href="mailto:egitim@yapayzekaakademi.com.tr?subject=%C3%9Cr%C3%BCn%20ve%20Kod%20De%C4%9Ferlendirme%3A%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme">Bu inceleme için görüşelim</a></div>
-<div><img class="fig" src="img/kod-tr.svg?v=8" width="480" height="400" alt="Randevu uygulamasının ürün, yapı, güvenlik ve yedek açısından değerlendirmesi ve öneri"><h3>Neye bakarız?</h3><ul class="dots ex"><li>Ürün ve akış</li><li>Yapı ve mimari</li><li>Güvenlik ve kişisel veri</li><li>Yedek, bakım ve maliyet</li></ul><h3>Ne kadar sürer?</h3><p>1 günlük hızlı kontrol ya da 3 günlük detaylı inceleme.</p></div>
-</div></section>
-<section id="mimari-degerlendirme" class="kurum">
-<div class="band"><div class="wrap"><span class="pill">Uzman incelemesi</span><h2>Mimari Değerlendirme</h2><span class="time">Birkaç gün ya da 2-3 hafta</span></div></div>
-<div class="wrap detail grid">
-<div><p class="intro">Kritik sistemleri olan kurumlar için bağımsız değerlendirme. Mimari kararları, teknik borcu ve operasyonel riskleri iş hedeflerinizle birlikte ele alırız.</p><p class="note"><a href="mimari-degerlendirme/">Ayrıntıları görün</a></p><div class="out"><b>Elinize geçen</b><p>Yönetici özeti, mevcut durum haritası, önceliklendirilmiş risk kaydı ve yol haritası.</p></div><a class="btn" href="mailto:egitim@yapayzekaakademi.com.tr?subject=Mimari%20De%C4%9Ferlendirme%3A%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme">Bu inceleme için görüşelim</a></div>
-<div><img class="fig" src="img/mimari-tr.svg?v=8" width="480" height="400" alt="Katmanlı sistem haritası, risk matrisi ve öncelikli yol haritası"><h3>Değerlendirme alanları</h3><ul class="dots ex"><li>İş hedeflerine uygunluk</li><li>Yapı ve bağımlılıklar</li><li>Performans ve ölçeklenme</li><li>Güvenlik ve kişisel veri</li><li>Süreklilik ve operasyon</li><li>Teknik borç ve ekip</li></ul><h3>Ne kadar sürer?</h3><p>Birkaç günlük sağlık kontrolü ya da 2-3 haftalık tam değerlendirme.</p></div>
-</div></section>
-</div>
 <section class="section"><div class="wrap"><h2>Kimden öğreneceksiniz?</h2>
-<div class="people"><div><h3>İbrahim Yıldız</h3><p>20 yılı aşkın deneyimli yazılım mühendisi ve mimar. E-ticaret, ödeme, telekom ve sigorta projelerinde çalıştı. Think &amp; Solve’un kurucusu. <a href="https://ibrahimyildiz.dev/tr/about/">Hakkımda</a></p></div>
+<div class="people"><div class="photo"><img src="img/ibrahim-yildiz.jpg" width="360" height="360" loading="lazy" alt="İbrahim Yıldız"><h3>İbrahim Yıldız</h3><p>20 yılı aşkın deneyimli yazılım mühendisi ve mimar. E-ticaret, ödeme, telekom ve sigorta projelerinde çalıştı. Think &amp; Solve’un kurucusu. <a href="https://ibrahimyildiz.dev/tr/about/">Hakkımda</a></p></div>
 <div><h3>Hasan Tezgel</h3><p>Yapay zekâ mentörü ve eğitmeni. 2015’ten bu yana yapay zekâ ve şirket içi otomasyon alanlarında danışmanlık, eğitim ve mentörlük veriyor. <a href="https://hasan.tezgel.com/hakkimda/">Hakkımda</a></p></div></div>
 <p class="together">Eğitimleri <a href="https://www.yapayzekaakademi.com.tr">Yapay Zeka Akademi</a>’de birlikte veriyoruz.</p>
 </div></section>
@@ -115,7 +72,7 @@
 <details><summary>Eğitimden sonra ne oluyor?</summary><ul class="dots"><li><b>İş Hayatında Yapay Zekâ:</b> 30 gün takip</li><li><b>Kendi İşini Çöz, Seviye 1:</b> 15 gün destek</li><li><b>Kendi İşini Çöz, Seviye 2:</b> 30 gün destek</li><li><b>Fikirden Ürüne:</b> 4 hafta boyunca açık destek grubu, ardından 30 gün takip</li></ul></details>
 <details><summary>Fiyat nedir?</summary><p>Kişi sayısına ve kapsama göre değişiyor. 15 dakikalık ön görüşmede ihtiyacınızı dinliyor, ardından teklif veriyoruz.</p></details>
 </div></div></section>
-<section class="contact" id="iletisim"><div class="wrap"><h2>Angarya azalsın, iş büyüsün.</h2><p>15 dakikada işinizi dinleyelim, hangi eğitimin uyduğunu birlikte bulalım.</p><a class="btn" href="mailto:egitim@yapayzekaakademi.com.tr?subject=%C3%96n%20g%C3%B6r%C3%BC%C5%9Fme">15 dakikalık ön görüşme isteyin</a></div></section>
+<section class="contact" id="iletisim"><div class="wrap"><h2>Angarya azalsın, iş büyüsün.</h2><p>15 dakikada işinizi dinleyelim, hangi eğitimin uyduğunu birlikte bulalım.</p><a class="btn" href="mailto:egitim@yapayzekaakademi.com.tr?subject=%C3%96n%20g%C3%B6r%C3%BC%C5%9Fme&amp;body=Sizi%20en%20%C3%A7ok%20yoran%20i%C5%9F%3A%0D%0A%0D%0A%C5%9Eirketiniz%20ya%20da%20mesle%C4%9Finiz%3A%0D%0A%0D%0ASize%20uygun%20g%C3%BCn%20ve%20saat%3A%0D%0A">15 dakikalık ön görüşme isteyin</a><p class="direct">E-posta programınız açılmazsa: <b>egitim@yapayzekaakademi.com.tr</b><br>Fiyat kapsama göre değişir; ön görüşmeden sonra teklif veririz.</p></div></section>
 </main>
 <footer><div class="wrap"><span>© 2026 İbrahim Yıldız</span><a href="https://www.yapayzekaakademi.com.tr">Yapay Zeka Akademi</a><a href="https://ibrahimyildiz.dev">ibrahimyildiz.dev</a></div></footer>
 <script>
