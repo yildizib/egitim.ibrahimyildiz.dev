@@ -7,13 +7,17 @@
 **Eğitimler**
 
 - **İş Hayatında Yapay Zekâ:** patronlar, yöneticiler ve ekipleri için. Yazışma, rapor, teklif ve analizde yapay zekâyı veriyi koruyarak kullanmak. 5 oturum.
-- **Kendi İşini Çöz:** tekrar eden bir işi küçük bir araca ya da otomasyona çevirmek. Yarım gün ya da 1 gün.
-- **Fikirden Ürüne:** kod bilmeden ya da az bilerek bir fikri yayındaki ilk ürüne dönüştürmek. 4 hafta.
+- **Kendi İşini Çöz:** ofis çalışanları ve esnaf için. Tekrar eden bir işi küçük bir araca ya da otomasyona çevirmek. Yarım gün ya da 1 gün.
+- **Fikirden Ürüne:** kendi ürününü yapmak isteyenler için. Kod bilmeden ya da az bilerek bir fikri yayındaki ilk ürüne dönüştürmek. 4 hafta.
 
 **Uzman incelemeleri**
 
-- **Ürün ve Kod Değerlendirme:** yapay zekâyla kendi uygulamasını yapan kişiler ve küçük işletmeler için ürünü, yapısını ve kodunu inceleyip öneri sunmak. 1 ya da 3 gün.
-- **Mimari Değerlendirme:** kurumların kritik sistemleri için bağımsız değerlendirme, risk kaydı ve yol haritası. Birkaç gün ya da 2-3 hafta.
+- **Ürün ve Kod Değerlendirme:** yapay zekâyla (vibe coding) kendi uygulamasını yapan kişiler ve küçük işletmeler için. Ürünü, yapısını ve kodunu inceleyip öneri sunmak. 1 ya da 3 gün.
+- **Mimari Değerlendirme:** kurumlar, şirketler ve büyük ekipler için. Kritik sistemlerin bağımsız değerlendirmesi, risk kaydı ve yol haritası. Birkaç gün ya da 2-3 hafta.
+
+**Veri güvenliği**
+
+Eğitimlerde veri güvenliğini üç adımlık bir yöntem olarak öğretiyoruz: ayırın, maskeleyin, kontrol edin. Maskelemeyi bilgisayarınızda yapan uygulamamız: [my-gpt-desktop](https://ibrahimyildiz.dev/my-gpt-desktop/).
 
 ## Site
 
@@ -27,6 +31,14 @@ Ana sayfa: **https://egitim.ibrahimyildiz.dev/**
 
 İletişim: egitim@yapayzekaakademi.com.tr
 
+## Bu depo
+
+Site düz HTML ve tek bir `style.css` dosyasından oluşur; derleme adımı yoktur. `main` dalına gönderilen her değişiklik GitHub Pages ile yayına çıkar.
+
+- Ana sayfa paketi seçtirir, her paketin ayrıntısı kendi klasöründeki sayfadadır. İngilizce sayfalar `en/` klasörlerindedir.
+- `v1/` klasörü eski tasarımın arşividir.
+- Yerelde görmek için: `python3 -m http.server 8123`, ardından http://localhost:8123/
+
 ---
 
 # AI Training
@@ -36,13 +48,17 @@ Hands-on AI training and expert reviews for your work. İbrahim Yıldız and Has
 **Training**
 
 - **AI at Work:** for business owners, managers and their teams. Using AI for emails, reports, quotes and analysis while keeping data safe. 5 sessions.
-- **Solve Your Own Task:** turning a repetitive task into a small tool or automation. Half a day or 1 day.
-- **From Idea to Product:** turning an idea into a first product that is live, with little or no coding knowledge. 4 weeks.
+- **Solve Your Own Task:** for office workers and shop owners. Turning a repetitive task into a small tool or automation. Half a day or 1 day.
+- **From Idea to Product:** for people who want to build their own product. Turning an idea into a first product that is live, with little or no coding knowledge. 4 weeks.
 
 **Expert reviews**
 
-- **Product and Code Review:** for people and small businesses who built their own app with AI: a review of the product, its structure and code, with recommendations. 1 or 3 days.
-- **Architecture Assessment:** an independent assessment of critical systems, with a risk register and roadmap. A few days or 2-3 weeks.
+- **Product and Code Review:** for people and small businesses who built their own app with AI (vibe coding). A review of the product, its structure and code, with recommendations. 1 or 3 days.
+- **Architecture Assessment:** for organisations, companies and large teams. An independent assessment of critical systems, with a risk register and roadmap. A few days or 2-3 weeks.
+
+**Data safety**
+
+In the trainings we teach data safety as a three-step method: separate, mask, check. Our app that does the masking on your own computer: [my-gpt-desktop](https://ibrahimyildiz.dev/my-gpt-desktop/).
 
 ## Website
 
@@ -55,3 +71,11 @@ Home page: **https://egitim.ibrahimyildiz.dev/en/**
 - [Architecture Assessment](https://egitim.ibrahimyildiz.dev/mimari-degerlendirme/en/)
 
 Contact: egitim@yapayzekaakademi.com.tr
+
+## This repository
+
+The site is plain HTML with a single `style.css`; there is no build step. Every change pushed to `main` goes live through GitHub Pages.
+
+- The home page helps visitors choose; each package has its details on its own page. English pages live in the `en/` folders.
+- The `v1/` folder is an archive of the old design.
+- To preview locally: `python3 -m http.server 8123`, then open http://localhost:8123/
