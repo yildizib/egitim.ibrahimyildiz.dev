@@ -127,6 +127,7 @@ mark{background:#f4d5c9;color:inherit;border-radius:3px;padding:2px 5px;font-wei
 .contact .direct{font-size:15.5px;margin:20px 0 0}
 .contact .direct b{overflow-wrap:anywhere;user-select:all}
 .contact .btn:hover{background:#e6eee5}
+.contact .actions{margin-top:0}
 footer{padding:22px 0;font-size:14.5px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px}
 footer .wrap>:first-child{margin-right:auto}
@@ -203,3 +204,11 @@ footer .wrap>:first-child{margin-right:auto}
 .when{display:grid;grid-template-columns:1fr 1fr;gap:24px 40px}
 .when li{border-top:3px solid var(--c);padding-top:13px;font-size:1.1rem;line-height:1.4}
 @media(max-width:700px){.when{grid-template-columns:minmax(0,1fr);gap:16px}}
+.sheet>.ct,.report>.ct{font-size:1.15rem;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin-bottom:8px}
+.report>.ct{margin-bottom:0}
+@media(max-width:700px){
+.program .grid{gap:0}
+.program .grid>div:first-child{display:contents}
+.program .grid>div:first-child>h2{order:-2}
+.program .grid>div:last-child{order:-1;margin-bottom:30px}
+}
