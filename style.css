@@ -198,7 +198,7 @@ footer .wrap>:first-child{margin-right:auto}
 .report em{font-style:normal;font-weight:700;color:var(--s)}
 .report em:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--s);margin-right:8px}
 .report li span{grid-column:1/-1;font-size:15px;color:var(--muted)}
-.report .ok{--s:#17695f}.report .mid{--s:#855400}.report .bad{--s:#a8281e}
+.report .ok{--s:#17695f}.report .low{--s:#52605f}.report .mid{--s:#855400}.report .bad{--s:#a8281e}
 .report .end{background:var(--t);color:var(--ink);border-radius:7px;padding:11px 14px;margin:4px 0 10px;font-size:15.5px}
 .report>p:last-child{font-size:14.5px}
 .map{display:block;width:100%;height:auto;margin-top:14px}

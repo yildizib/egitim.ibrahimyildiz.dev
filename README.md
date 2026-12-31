@@ -8,7 +8,7 @@
 
 - **İş Hayatında Yapay Zekâ:** patronlar, yöneticiler ve ekipleri için. Yazışma, rapor, teklif ve analizde yapay zekâyı veriyi koruyarak kullanmak. 5 oturum.
 - **Kendi İşini Çöz:** ofis çalışanları ve esnaf için. Tekrar eden bir işi küçük bir araca ya da otomasyona çevirmek. Yarım gün ya da 1 gün.
-- **Fikirden Ürüne:** kendi ürününü yapmak isteyenler için. Kod bilmeden ya da az bilerek bir fikri yayındaki ilk ürüne dönüştürmek. 4 hafta.
+- **Fikirden Ürüne:** kendi ürününü yapmak isteyenler için. Kod bilmeden ya da az bilerek bir fikri yayına hazır ilk sürüme dönüştürmek. 4 hafta.
 
 **Uzman incelemeleri**
 
@@ -49,7 +49,7 @@ Hands-on AI training and expert reviews for your work. İbrahim Yıldız and Has
 
 - **AI at Work:** for business owners, managers and their teams. Using AI for emails, reports, quotes and analysis while keeping data safe. 5 sessions.
 - **Solve Your Own Task:** for office workers and shop owners. Turning a repetitive task into a small tool or automation. Half a day or 1 day.
-- **From Idea to Product:** for people who want to build their own product. Turning an idea into a first product that is live, with little or no coding knowledge. 4 weeks.
+- **From Idea to Product:** for people who want to build their own product. Turning an idea into a first version ready to launch, with little or no coding knowledge. 4 weeks.
 
 **Expert reviews**
 
