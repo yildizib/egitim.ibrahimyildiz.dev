@@ -178,6 +178,7 @@ footer .wrap>:first-child{margin-right:auto}
 .row .time{text-align:left}
 .landing .nav{gap:12px}
 .landing .brand small{display:none}
+.landing .brand{min-width:0}
 .landing .nav .btn{flex:none;padding:9px 12px}
 .section,.security,.contact{padding:38px 0}
 .actions .btn,.contact .btn{width:100%}
@@ -214,3 +215,4 @@ footer .wrap>:first-child{margin-right:auto}
 .program .grid>div:last-child{order:-1;margin-bottom:30px}
 }
 @media(max-width:560px){.home{display:none}}
+@media(max-width:380px){.landing .brand img{display:none}.landing .brand{font-size:15px}}
