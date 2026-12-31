@@ -43,7 +43,7 @@ Site düz HTML ve tek bir `style.css` dosyasından oluşur; derleme adımı yokt
 
 # AI Training
 
-Hands-on AI training and expert reviews for your work. İbrahim Yıldız and Hasan Tezgel teach the trainings together at [Yapay Zeka Akademi](https://www.yapayzekaakademi.com.tr).
+Hands-on AI training and expert reviews for your work. İbrahim Yıldız and Hasan Tezgel teach the courses together at [Yapay Zeka Akademi](https://www.yapayzekaakademi.com.tr).
 
 **Training**
 
@@ -58,7 +58,7 @@ Hands-on AI training and expert reviews for your work. İbrahim Yıldız and Has
 
 **Data safety**
 
-In the trainings we teach data safety as a three-step method: separate, mask, check. Our app that does the masking on your own computer: [my-gpt-desktop](https://ibrahimyildiz.dev/my-gpt-desktop/).
+In our courses we teach data safety as a three-step method: separate, mask, check. Our app that does the masking on your own computer: [my-gpt-desktop](https://ibrahimyildiz.dev/my-gpt-desktop/).
 
 ## Website
 
